@@ -16,4 +16,4 @@
 
 **4. Requisitos Técnicos:**
 
-> A princípio, serão utilizadas as linguagens HTML, CSS, TypeScript e o bootstrap para a construção do front-end do projeto
+> A princípio, serão utilizadas as linguagens HTML, CSS, TypeScript e o bootstrap para a construção do front-end do projeto, sendo o Typescript usado devido a sua tipagem estática, ferramentas e legibilidade e o bootstrap pela ampla gama de componentes e recursos. Para o back-end sera usado o PHP.

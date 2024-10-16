@@ -55,6 +55,9 @@ O **Sistema de Locação de Equipamentos** será um portal web com as seguintes 
 - **Servidor Web**:
   - **Nginx**: Para hospedar o sistema e gerenciar as requisições.
 
+- **Setorização**:
+  - **Docker**: Devido a sua consistência no ambiente e facilidade de configuração.
+
 ### Justificativa das Escolhas
 - **PHP e MySQL** são tecnologias amplamente utilizadas, com boa documentação e suporte.
 - **Bootstrap** oferece uma interface moderna e responsiva sem a necessidade de desenvolvimento complexo de CSS.

@@ -1,5 +1,8 @@
 # Sistema de Locação de Equipamentos
 
+** Link
+https://youtu.be/zqPlqKhtM4k
+
 ## Tema do Sistema
 
 Empresas, instituições educacionais e profissionais autônomos frequentemente necessitam alugar equipamentos por períodos limitados. No entanto, o processo de locação é, muitas vezes, desorganizado, resultando em erros como dupla reserva de itens e falta de controle sobre devoluções e manutenções.

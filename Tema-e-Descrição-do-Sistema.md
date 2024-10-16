@@ -1,6 +1,6 @@
 # Sistema de Locação de Equipamentos
 
-## Link
+## Link do Vídeo
 https://youtu.be/zqPlqKhtM4k
 
 ## Tema do Sistema

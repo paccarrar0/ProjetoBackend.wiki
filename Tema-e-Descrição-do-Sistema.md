@@ -37,7 +37,7 @@ O **Sistema de Locação de Equipamentos** será um portal web com as seguintes 
 ### Tecnologias Utilizadas
 
 - **Frontend**: 
-  - **HTML5, CSS3**: Para uma interface responsiva.
+  - **HTML5, CSS3(Bootstrap)**: Para uma interface responsiva.
   - **JavaScript**: Para requisições assíncronas e verificações em tempo real de disponibilidade.
   
 - **Backend**:

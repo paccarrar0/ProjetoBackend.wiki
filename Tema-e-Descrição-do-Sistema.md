@@ -17,6 +17,7 @@ O **Sistema de Locação de Equipamentos** será um portal web com as seguintes 
 3. **Gestão de Devoluções**: O sistema permitirá o controle sobre a devolução de equipamentos, incluindo alertas para devoluções atrasadas e a possibilidade de aplicar penalidades.
 4. **Relatórios e Controle**: Relatórios para administradores sobre status das locações.
 5. **Validações de Disponibilidade**: Garantia de que equipamentos não sejam reservados por mais de um usuário para o mesmo período.
+6. **Acesso sem validação**: Usuários sem validação poderão acessar os equipamentos disponíveis, porém precisarão de cadastro para fazer reserva.
 
 ---
 

@@ -1,19 +1,57 @@
-### Tema e Descrição do Sistema
+# Sistema de Locação de Equipamentos
 
-***
+## Tema do Sistema
 
-**1. O tema do Sistema:**
+Empresas, instituições educacionais e profissionais autônomos frequentemente necessitam alugar equipamentos por períodos limitados. No entanto, o processo de locação é, muitas vezes, desorganizado, resultando em erros como dupla reserva de itens e falta de controle sobre devoluções e manutenções.
+O **Sistema de Locação de Equipamentos** resolve o problema de gerenciamento de locações, facilitando o processo de reserva, devolução e manutenção dos equipamentos. Sua relevância está em facilitar o acesso e o controle de recursos, permitindo que empresas e profissionais autônomos otimizem o uso de seus equipamentos. Isso ajuda a evitar perdas financeiras e falhas, sendo particularmente importante para empresas que oferecem serviços de locação de equipamentos.
 
-> O projeto visa a criação de um sistema para consulta do ensalamento por parte dos alunos de uma instituição de ensino. A escolha foi pensada com um problema real em mente, onde existe a necessidade, em meu trabalho, de uma aplicação para para a consulta do ensalamento referente aos cursos e turmas em seus respectivos períodos.
+---
 
-**2. Descrição do Sistema:**
+## Descrição do Sistema
 
-> As funcionalidade de consulta filtrada por turma deve ser implementada para qualquer usuário, sem a necessidade de um login. Caso seja realizado o login, o usuário deve obter uma experiência mais personalizada acessando diretamente o ensalamento de sua turma. O acesso de administrador tem como objetivo de realizar o lançamento do ensalamento, populando o banco de dados.
+### Funcionalidades Principais
+O **Sistema de Locação de Equipamentos** será um portal web com as seguintes funcionalidades:
 
-**3. Impacto Esperado:**
+1. **Cadastro de Equipamentos**: Administradores poderão cadastrar novos equipamentos, incluir fotos, descrições e status (disponível, em manutenção, etc.).
+2. **Sistema de Reservas**: Usuários visualizarão os equipamentos disponíveis, poderão fazer reservas por período.
+3. **Gestão de Devoluções**: O sistema permitirá o controle sobre a devolução de equipamentos, incluindo alertas para devoluções atrasadas e a possibilidade de aplicar penalidades.
+4. **Relatórios e Controle**: Relatórios para administradores sobre status das locações, equipamentos mais locados e controle de devoluções/manutenções.
+5. **Validações de Disponibilidade**: Garantia de que equipamentos não sejam reservados por mais de um usuário para o mesmo período.
 
-> O sistema visa a facilidade de acesso as informações de ensalamento pelos alunos e professores. Espera-se que, caso implementado, um sistema com os objetivos listados a cima facilite o acesso e o cadastro das informações, tendo em vista que atualmente existe apenas a opção do acesso a documentos não interativos através do site da instituição.
+---
 
-**4. Requisitos Técnicos:**
+## Impacto Esperado
 
-> A princípio, serão utilizadas as linguagens HTML, CSS, TypeScript e o bootstrap para a construção do front-end do projeto, sendo o Typescript usado devido a sua tipagem estática, ferramentas e legibilidade e o bootstrap pela ampla gama de componentes e recursos. Para o back-end sera usado o PHP.
+### Benefícios para os Usuários e a Organização
+- **Melhor organização e controle**: A organização poderá monitorar e controlar o fluxo de seus equipamentos com maior eficiência, reduzindo perdas e melhorando o gerenciamento de locações.
+- **Facilidade de acesso**: Usuários poderão verificar a disponibilidade de equipamentos em tempo real, facilitando o planejamento de suas atividades.
+- **Redução de erros humanos**: A automação reduzirá erros como conflitos de reserva ou esquecimentos de devolução, agilizando o processo de locação.
+- **Economia de tempo**: Tanto a empresa quanto os usuários economizarão tempo na gestão de locações.
+- **Melhoria nas operações**: Empresas que dependem da locação de equipamentos terão uma operação mais ágil e segura, com maior eficiência e satisfação do cliente.
+
+---
+
+## Requisitos Técnicos
+
+### Tecnologias Utilizadas
+
+- **Frontend**: 
+  - **HTML5, CSS3**: Para uma interface responsiva.
+  - **JavaScript**: Para requisições assíncronas e verificações em tempo real de disponibilidade.
+  
+- **Backend**:
+  - **PHP**: Para a lógica de negócios e manipulação do banco de dados.
+  
+- **Banco de Dados**:
+  - **MySQL**: Para armazenamento dos dados, como equipamentos, usuários, reservas e devoluções.
+  
+- **Testes**:
+  - **PHPUnit**: Para garantir a qualidade do código com testes unitários e de integração.
+  
+- **Servidor Web**:
+  - **Nginx**: Para hospedar o sistema e gerenciar as requisições.
+
+### Justificativa das Escolhas
+- **PHP e MySQL** são tecnologias amplamente utilizadas, com boa documentação e suporte.
+- **Bootstrap** oferece uma interface moderna e responsiva sem a necessidade de desenvolvimento complexo de CSS.
+- **PHPUnit** garante que funcionalidades críticas como reservas e devoluções sejam devidamente testadas, evitando falhas no sistema.

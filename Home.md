@@ -2,3 +2,5 @@
 O Sistema de Locação de Equipamentos é uma plataforma web que facilita a gestão de aluguel de equipamentos tecnológicos, permitindo que usuários façam reservas, devoluções e acompanhem o status de itens em tempo real. Administradores podem cadastrar novos equipamentos, controlar reservas e gerar relatórios, otimizando o processo de locação e garantindo maior organização e eficiência.
 
 - [1. Tema e Descrição do Sistema](https://github.com/paccarrar0/ProjetoBackend/wiki/Tema-e-Descrição-do-Sistema)
+- [2. Diagrama de Atividades](https://github.com/paccarrar0/ProjetoBackend/wiki/Diagrama-de-atividades)
+- [3. Mantenedores](https://github.com/paccarrar0/ProjetoBackend/wiki/Mantenedores)

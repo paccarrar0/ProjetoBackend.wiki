@@ -2,6 +2,7 @@
 
 ## Link do Vídeo
 
+https://youtu.be/SZG3X15sZ0E
 
 ## Modelagem do banco
 

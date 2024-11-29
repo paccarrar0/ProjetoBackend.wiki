@@ -5,4 +5,4 @@ O Sistema de Locação de Equipamentos é uma plataforma web que facilita a gest
 - [2. Diagrama de Atividades](https://github.com/paccarrar0/ProjetoBackend/wiki/Diagrama-de-atividades)
 - [3. Modelagem do Banco de Dados](https://github.com/paccarrar0/ProjetoBackend/wiki/Modelagem-do-Banco-de-Dados)
 - [4. Autenticação de Admin e Usuário](https://github.com/paccarrar0/ProjetoBackend/wiki/Área-administrativa-e-área-do-usuário,-com-funcionalidades-de-login-e-logout)
-- [4. Mantenedores](https://github.com/paccarrar0/ProjetoBackend/wiki/Mantenedores)
+- [5. Mantenedores](https://github.com/paccarrar0/ProjetoBackend/wiki/Mantenedores)
